@@ -8,12 +8,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=atharvaansingkar" alt="atharvaansingkar" /></a> </p>
 
-- 🔭 I’m currently working on **Python Flask Project**
-
-- 🌱 I’m currently learning **Next.js**
-
-- 💬 Ask me about **React, Flask**
-
 - 📫 How to reach me **atharvaansingkar2004@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
